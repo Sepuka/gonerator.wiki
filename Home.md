@@ -1,0 +1,1 @@
+The purpose of this project is providing the set of the number or string sequence generators.
